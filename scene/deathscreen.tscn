@@ -1,0 +1,55 @@
+[gd_scene load_steps=6 format=3 uid="uid://6eex8bwy3db5"]
+
+[ext_resource type="Script" uid="uid://dxlp3ek8c6pit" path="res://script/deathscreen.gd" id="1_ypmdv"]
+[ext_resource type="Theme" uid="uid://brewfhfdcccey" path="res://assets/theme.tres" id="2_w7y1o"]
+[ext_resource type="FontFile" uid="uid://d0h702olva8rx" path="res://assets/Dhurjati-Regular.ttf" id="3_e13ij"]
+[ext_resource type="AudioStream" uid="uid://cqvg8lvum26po" path="res://assets/music/button-pressed(chosic.com).mp3" id="4_e13ij"]
+[ext_resource type="AudioStream" uid="uid://bei6jvk4c61ra" path="res://assets/music/heart-beat(chosic.com).mp3" id="5_im257"]
+
+[node name="deathscreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ypmdv")
+
+[node name="PanelContainer" type="PanelContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("2_w7y1o")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="Label" type="Label" parent="PanelContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_e13ij")
+theme_override_font_sizes/font_size = 202
+text = "You Died"
+
+[node name="Button" type="Button" parent="PanelContainer/VBoxContainer"]
+custom_minimum_size = Vector2(400, 100)
+layout_mode = 2
+size_flags_horizontal = 4
+theme = ExtResource("2_w7y1o")
+theme_override_fonts/font = ExtResource("3_e13ij")
+theme_override_font_sizes/font_size = 40
+text = "Revive"
+
+[node name="buttonClickSound" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("4_e13ij")
+volume_db = 3.171
+pitch_scale = 2.43
+
+[node name="heartbeat_sound" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("5_im257")
+volume_db = 12.0
+
+[connection signal="pressed" from="PanelContainer/VBoxContainer/Button" to="." method="_on_button_pressed"]

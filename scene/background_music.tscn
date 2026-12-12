@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3 uid="uid://cirht36k1edlq"]
+
+[ext_resource type="AudioStream" uid="uid://dog77qkmltsr1" path="res://assets/music/Rise.wav" id="1_g1dms"]
+[ext_resource type="Script" uid="uid://ptd7ljoy2op3" path="res://script/background_music.gd" id="2_p2hai"]
+
+[node name="backgroundMusic" type="AudioStreamPlayer"]
+stream = ExtResource("1_g1dms")
+volume_db = -31.811
+script = ExtResource("2_p2hai")

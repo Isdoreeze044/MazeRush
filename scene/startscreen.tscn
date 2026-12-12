@@ -1,0 +1,78 @@
+[gd_scene load_steps=4 format=3 uid="uid://be45n03j70p3t"]
+
+[ext_resource type="Script" uid="uid://cej1dfvi5qxhj" path="res://script/startscreen.gd" id="1_5sra7"]
+[ext_resource type="Theme" uid="uid://brewfhfdcccey" path="res://assets/theme.tres" id="1_85lek"]
+[ext_resource type="AudioStream" uid="uid://cqvg8lvum26po" path="res://assets/music/button-pressed(chosic.com).mp3" id="3_85lek"]
+
+[node name="startscreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_85lek")
+script = ExtResource("1_5sra7")
+
+[node name="PanelContainer" type="PanelContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="title" type="RichTextLabel" parent="PanelContainer/VBoxContainer"]
+modulate = Color(0.945098, 0.0784314, 0.223529, 1)
+layout_mode = 2
+theme_override_font_sizes/normal_font_size = 200
+bbcode_enabled = true
+text = "[wave]MazeRush"
+fit_content = true
+autowrap_mode = 0
+
+[node name="playButton" type="Button" parent="PanelContainer/VBoxContainer"]
+custom_minimum_size = Vector2(400, 100)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 60
+text = "Play"
+
+[node name="options" type="Button" parent="PanelContainer/VBoxContainer"]
+custom_minimum_size = Vector2(400, 100)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 60
+text = "Help
+"
+
+[node name="quitButton" type="Button" parent="PanelContainer/VBoxContainer"]
+custom_minimum_size = Vector2(400, 100)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 60
+text = "Quit"
+
+[node name="buttonClickSound" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("3_85lek")
+volume_db = 9.0
+pitch_scale = 2.43
+
+[node name="cursorparticles" type="CPUParticles2D" parent="."]
+amount = 30
+lifetime = 0.5
+direction = Vector2(0, -1)
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 10.0
+initial_velocity_max = 30.0
+scale_amount_min = 8.0
+scale_amount_max = 10.0
+
+[connection signal="pressed" from="PanelContainer/VBoxContainer/playButton" to="." method="_on_play_button_pressed"]
+[connection signal="pressed" from="PanelContainer/VBoxContainer/options" to="." method="_on_options_pressed"]
+[connection signal="pressed" from="PanelContainer/VBoxContainer/quitButton" to="." method="_on_quit_button_pressed"]

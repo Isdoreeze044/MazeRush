@@ -1,0 +1,50 @@
+[gd_scene load_steps=5 format=3 uid="uid://bmmdg4tgydo1h"]
+
+[ext_resource type="FontFile" uid="uid://d0h702olva8rx" path="res://assets/Dhurjati-Regular.ttf" id="1_m7oiy"]
+[ext_resource type="Script" uid="uid://c6gjqw55vsbtn" path="res://script/helpscreen.gd" id="1_xet2f"]
+[ext_resource type="Theme" uid="uid://brewfhfdcccey" path="res://assets/theme.tres" id="2_0s522"]
+[ext_resource type="AudioStream" uid="uid://cqvg8lvum26po" path="res://assets/music/button-pressed(chosic.com).mp3" id="4_tkpn5"]
+
+[node name="Helpscreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_xet2f")
+
+[node name="PanelContainer" type="PanelContainer" parent="."]
+layout_mode = 1
+anchors_preset = 13
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="PanelContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_m7oiy")
+theme_override_font_sizes/font_size = 60
+text = "Controls
+-WASD
+-Space
+-Cursor"
+
+[node name="Button" type="Button" parent="PanelContainer/VBoxContainer"]
+layout_mode = 2
+theme = ExtResource("2_0s522")
+theme_override_fonts/font = ExtResource("1_m7oiy")
+theme_override_font_sizes/font_size = 51
+text = "Back"
+
+[node name="buttonClickSound" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("4_tkpn5")
+volume_db = 3.171
+pitch_scale = 2.43
+
+[connection signal="pressed" from="PanelContainer/VBoxContainer/Button" to="." method="_on_button_pressed"]

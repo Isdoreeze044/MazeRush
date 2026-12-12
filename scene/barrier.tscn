@@ -1,0 +1,52 @@
+[gd_scene load_steps=7 format=3 uid="uid://dodkx13kw617s"]
+
+[ext_resource type="Texture2D" uid="uid://draokekgi3vh4" path="res://assets/barrier.png" id="1_kmie8"]
+[ext_resource type="Script" uid="uid://pknalycqq68b" path="res://script/barrier.gd" id="1_nceho"]
+[ext_resource type="Texture2D" uid="uid://bhvoqirls0jg6" path="res://assets/barrier2.png" id="2_nceho"]
+[ext_resource type="AudioStream" uid="uid://f3rds5auvbeb" path="res://assets/music/Wilhelm-scream-chosic.com_.mp3" id="4_gwn6d"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_gwn6d"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_kmie8")
+}],
+"loop": true,
+"name": &"greenDoor",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_nceho")
+}],
+"loop": true,
+"name": &"redDoor",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_355g0"]
+size = Vector2(20, 183)
+
+[node name="barrier" type="Area2D"]
+z_index = -4
+script = ExtResource("1_nceho")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_gwn6d")
+animation = &"redDoor"
+autoplay = "redDoor"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 0.5)
+shape = SubResource("RectangleShape2D_355g0")
+
+[node name="Timer" type="Timer" parent="."]
+wait_time = 0.696
+one_shot = true
+
+[node name="scream_sound" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("4_gwn6d")
+volume_db = 4.0
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

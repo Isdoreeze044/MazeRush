@@ -1,0 +1,41 @@
+[gd_scene load_steps=6 format=3 uid="uid://br2fffdv0lpwl"]
+
+[ext_resource type="Script" uid="uid://wg63geeqnpli" path="res://script/enemy_explosion.gd" id="1_xjjyx"]
+[ext_resource type="AudioStream" uid="uid://cybjw8q3g6hgf" path="res://assets/music/u_b32baquv5u-8-bit-explosion-3-340456.mp3" id="2_1s3yy"]
+
+[sub_resource type="Curve" id="Curve_iu8ug"]
+_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(1e-05, 1), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_xjjyx"]
+curve = SubResource("Curve_iu8ug")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_iu8ug"]
+particle_flag_disable_z = true
+angle_min = 1.07288e-05
+angle_max = 360.0
+spread = 180.0
+radial_velocity_min = 250.0
+radial_velocity_max = 400.0
+gravity = Vector3(0, 0, 0)
+scale_min = 8.0
+scale_max = 14.0
+alpha_curve = SubResource("CurveTexture_xjjyx")
+
+[node name="enemyExplosion" type="Node2D"]
+script = ExtResource("1_xjjyx")
+
+[node name="GPUParticles2D" type="GPUParticles2D" parent="."]
+modulate = Color(1, 0.0509804, 0.0588235, 1)
+scale = Vector2(3, 3)
+emitting = false
+amount = 20
+lifetime = 0.5
+one_shot = true
+explosiveness = 1.0
+process_material = SubResource("ParticleProcessMaterial_iu8ug")
+
+[node name="explosionSound" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("2_1s3yy")
+volume_db = 6.312
+pitch_scale = 0.9

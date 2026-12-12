@@ -1,0 +1,33 @@
+[gd_scene load_steps=6 format=3 uid="uid://q5ohv1ddejw4"]
+
+[ext_resource type="Script" uid="uid://37erxmh53hcv" path="res://script/door_2.gd" id="1_lvdda"]
+[ext_resource type="Texture2D" uid="uid://0awcpl5et86i" path="res://assets/door.png" id="1_m8c1j"]
+[ext_resource type="AudioStream" uid="uid://c2rgd7gly48qi" path="res://assets/music/vine-boom-sound-effect(chosic.com).mp3" id="2_lvdda"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_3ns4p"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_m8c1j")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_m8c1j"]
+size = Vector2(26, 59)
+
+[node name="door2" type="Area2D"]
+script = ExtResource("1_lvdda")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_3ns4p")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, -1.5)
+shape = SubResource("RectangleShape2D_m8c1j")
+
+[node name="vine_boom" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("2_lvdda")
+volume_db = 6.582

@@ -1,0 +1,34 @@
+[gd_scene load_steps=6 format=3 uid="uid://c7hoi43dw2ah7"]
+
+[ext_resource type="Script" uid="uid://d0o6gjiha55bt" path="res://script/player.gd" id="1_xo3ru"]
+[ext_resource type="Texture2D" uid="uid://cpctaitenww6y" path="res://assets/player.png" id="2_hjaqi"]
+[ext_resource type="AudioStream" uid="uid://bpeldse15ybyj" path="res://assets/music/Star-wars-blaster-2(chosic.com).mp3" id="3_fvtld"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_fvtld"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_hjaqi")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4qnqm"]
+size = Vector2(153, 156)
+
+[node name="player" type="CharacterBody2D" groups=["player"]]
+script = ExtResource("1_xo3ru")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_fvtld")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_4qnqm")
+
+[node name="shoot_point" type="Node2D" parent="."]
+position = Vector2(126, -1)
+
+[node name="shoot_sound" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("3_fvtld")

@@ -1,0 +1,27 @@
+[gd_scene load_steps=5 format=3 uid="uid://c26cmdqupjbgx"]
+
+[ext_resource type="Texture2D" uid="uid://ctbecy483wil3" path="res://assets/coin.png" id="1_s0dlu"]
+[ext_resource type="Script" uid="uid://d1uu221lcwshe" path="res://script/coin.gd" id="1_ya73g"]
+[ext_resource type="AudioStream" uid="uid://c4n6l588d482" path="res://assets/music/coin.wav" id="3_leebs"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_leebs"]
+size = Vector2(54, 51)
+
+[node name="coin" type="Area2D"]
+z_index = -4
+scale = Vector2(0.3, 0.3)
+script = ExtResource("1_ya73g")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_s0dlu")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 0.5)
+shape = SubResource("RectangleShape2D_leebs")
+
+[node name="pickup" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("3_leebs")
+volume_db = 12.0
+pitch_scale = 0.8
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

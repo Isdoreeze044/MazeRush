@@ -1,0 +1,70 @@
+[gd_scene load_steps=5 format=3 uid="uid://cgiuuy0yc0o24"]
+
+[ext_resource type="Script" uid="uid://vr7tdi4hbgv0" path="res://script/endgame_sate.gd" id="1_s7ssh"]
+[ext_resource type="Theme" uid="uid://brewfhfdcccey" path="res://assets/theme.tres" id="2_5ewum"]
+[ext_resource type="FontFile" uid="uid://d0h702olva8rx" path="res://assets/Dhurjati-Regular.ttf" id="3_cxvht"]
+[ext_resource type="AudioStream" uid="uid://cqvg8lvum26po" path="res://assets/music/button-pressed(chosic.com).mp3" id="4_cxvht"]
+
+[node name="endgame_sate" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -3.0
+offset_bottom = 3.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(1.69939, 1.51241)
+script = ExtResource("1_s7ssh")
+
+[node name="PanelContainer" type="PanelContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.599857, 0.894209)
+theme = ExtResource("2_5ewum")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="title" type="RichTextLabel" parent="PanelContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_fonts/normal_font = ExtResource("3_cxvht")
+theme_override_font_sizes/normal_font_size = 160
+bbcode_enabled = true
+text = "[wave]Game Completed"
+fit_content = true
+autowrap_mode = 0
+
+[node name="replay" type="Button" parent="PanelContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+text = "Replay"
+
+[node name="quit" type="Button" parent="PanelContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+text = "Quit"
+
+[node name="cursorparticles" type="CPUParticles2D" parent="."]
+amount = 30
+lifetime = 0.5
+direction = Vector2(0, -1)
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 10.0
+initial_velocity_max = 30.0
+scale_amount_min = 8.0
+scale_amount_max = 10.0
+
+[node name="buttonClickSound" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("4_cxvht")
+volume_db = 3.171
+pitch_scale = 2.43
+
+[connection signal="pressed" from="PanelContainer/VBoxContainer/replay" to="." method="_on_replay_pressed"]
+[connection signal="pressed" from="PanelContainer/VBoxContainer/quit" to="." method="_on_quit_pressed"]
