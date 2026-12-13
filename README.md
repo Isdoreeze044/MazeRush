@@ -8,7 +8,7 @@ Tools used- Godot and GDScript
 
 Development- It's safe to say that the development progress for the recent update was all sunshine and rainbow, what actually took time the most was tweaking the game's code and look to make gameplay experience better.
 
-Installation : It's a browser game, I will be realizing it on my itch page: https://vick-88.itch.io/
+Installation : It's a browser game for now, I will be realizing it on my itch page: https://vick-88.itch.io/
 
 Images
 
