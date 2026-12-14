@@ -27,6 +27,8 @@ Added new level(level 4)
 ,connected scenes to each other properly
 ,Made additional gameplay improvements e.g added particle effect to the levels menu.
 
+In this level , the obstacles move to and fro while the door move randomly while the enemies still spawn, so it's slighter harder.
+
 Images
 
 <img width="959" height="539" alt="level4gameplay" src="https://github.com/user-attachments/assets/02d6b03c-5410-4214-a1ea-6c5822301467" />
