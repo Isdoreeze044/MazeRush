@@ -8,7 +8,7 @@ Tools used- Godot and GDScript
 
 Development- It's safe to say that the development progress for the recent update was all sunshine and rainbow, what actually took time the most was tweaking the game's code and look to make gameplay experience better.
 
-Installation : It's a browser game for now, I will be realizing it on my itch page: https://vick-88.itch.io/
+Installation : It will be a browser game for now, I will be realizing it on my itch page: https://vick-88.itch.io/, you can install the Godot Engine version 4 , open the folder there and run the game.
 
 Images
 
@@ -21,21 +21,24 @@ Images
 
 latest Update
 
-Added new level(level 4)
-,updated previous scenes
-,Improven background music control
-,connected scenes to each other properly
-,Made additional gameplay improvements e.g added particle effect to the levels menu.
-
-In this level , the obstacles move to and fro while the door move randomly while the enemies still spawn, so it's slighter harder.
+- Added a boss that shoots in 8 directions.
+- Added a new level(level 6 but it's a scene).
+- Added power-ups that let the player shoot multiple bullets simultaneously.
+- Debugged and improved existing code.
 
 Images
 
-<img width="959" height="539" alt="level4gameplay" src="https://github.com/user-attachments/assets/02d6b03c-5410-4214-a1ea-6c5822301467" />
+<img width="959" height="539" alt="level5" src="https://github.com/user-attachments/assets/bdfeeb59-9d94-4957-8f85-582874cd9938" />
 
-<img width="959" height="539" alt="level4" src="https://github.com/user-attachments/assets/aa1b35c9-4368-4a7d-9a69-997041313fbf" />
+<img width="959" height="539" alt="boss" src="https://github.com/user-attachments/assets/7269de9c-30f0-4e81-990b-1dc9fe9f0d04" />
 
-<img width="959" height="539" alt="helpsreenupdate" src="https://github.com/user-attachments/assets/bd064460-4e77-4d22-a813-79abeb798c4e" />
+<img width="959" height="539" alt="powerup" src="https://github.com/user-attachments/assets/7f9a035a-f2c3-4110-a484-8ada5561c5fe" />
+
+
+
+
+
+
 
 
 
