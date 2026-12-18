@@ -19,20 +19,33 @@ Images
 <img width="959" height="539" alt="levelscreen2" src="https://github.com/user-attachments/assets/b621f5b6-ad56-4d32-b17d-35d1301280f7" />
 
 
-latest Update
+Latest Update — December 18, 2026
 
-- Added a boss that shoots in 8 directions.
-- Added a new level(level 6 but it's a scene).
-- Added power-ups that let the player shoot multiple bullets simultaneously.
-- Debugged and improved existing code.
+Today I was  majorly focused on expanding MazeRush's gameplay mechanics and improving its combat system.
+
+Development Progress
+- Worked on implementing a boss fight for Level 5.
+- wxperimented with boss attack patterns and multi-directional bullet spawning.
+- Worked on spawning multiple projectiles and controlling their movement and direction(this was actually what took my time).
+- Debugged issues with projectile behavior, including bullets moving incorrectly and escaping through walls.
+- Continued improving enemy interactions and gameplay functionality.
+- Experimented with new attack mechanics to make boss fights more challenging and engaging.
+- Added boss to main game scene.
+
+The part of the development that really took my time was the part where I had to make the enemies spawn correctly
+from the boss, I tried spawning of of the enemies all at once but they woul lag and theu won't track down the player properly caus ethey will be stock together, this left me seriously brainstorming on a better way to go around the spawing,but I didn't comeuo with any thing useful, it was then I made my research and found out about something they call "Tau" which is basically a full circle in radians (2*Pi), so from here I found out that I could use the for loop to instantiate these enemies at any part of the circumference.
+They are actaully alot of other things that where challanging for me to figure outbecuase this time the code logic just felt like becoming more complex and sometimes it's very overwhelming for me as a rookie.
+
+Notice: I reduced the levels to 5 levels becuase initially they where 15 and I thought it would be to long to play.
+
 
 Images
 
-<img width="959" height="539" alt="level5" src="https://github.com/user-attachments/assets/bdfeeb59-9d94-4957-8f85-582874cd9938" />
+<img width="959" height="539" alt="level5" src="https://github.com/user-attachments/assets/add8eb74-ec4a-4f58-8ce7-d62de5ab884c" />
 
-<img width="959" height="539" alt="boss" src="https://github.com/user-attachments/assets/7269de9c-30f0-4e81-990b-1dc9fe9f0d04" />
+<img width="959" height="539" alt="level5script" src="https://github.com/user-attachments/assets/ae7eadde-865c-4665-9248-ad4177ca9ad0" />
 
-<img width="959" height="539" alt="powerup" src="https://github.com/user-attachments/assets/7f9a035a-f2c3-4110-a484-8ada5561c5fe" />
+
 
 
 
