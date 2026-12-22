@@ -19,31 +19,19 @@ Images
 <img width="959" height="539" alt="levelscreen2" src="https://github.com/user-attachments/assets/b621f5b6-ad56-4d32-b17d-35d1301280f7" />
 
 
-Latest Update — December 18, 2026
+Latest Update — December 23, 2026
 
-Today I was  majorly focused on expanding MazeRush's gameplay mechanics and improving its combat system.
+After alot of playtesting , I found out that MazeRush had a lot of problems, I was focused on fixing these problems to improve thegame play experience and so far I've done the following:
 
-Development Progress
-- Worked on implementing a boss fight for Level 5.
-- wxperimented with boss attack patterns and multi-directional bullet spawning.
-- Worked on spawning multiple projectiles and controlling their movement and direction(this was actually what took my time).
-- Debugged issues with projectile behavior, including bullets moving incorrectly and escaping through walls.
-- Continued improving enemy interactions and gameplay functionality.
-- Experimented with new attack mechanics to make boss fights more challenging and engaging.
-- Added boss to main game scene.
+-Added enemy start door: Enemies normally spawned out randomly out of no specific point on the navigation map and this was frustrationg to players so I decided to create red squares in the game where the players would spawn out from.
 
-The part of the development that really took my time was the part where I had to make the enemies spawn correctly
-from the boss, I tried spawning of of the enemies all at once but they woul lag and theu won't track down the player properly caus ethey will be stock together, this left me seriously brainstorming on a better way to go around the spawing,but I didn't comeuo with any thing useful, it was then I made my research and found out about something they call "Tau" which is basically a full circle in radians (2*Pi), so from here I found out that I could use the for loop to instantiate these enemies at any part of the circumference.
-They are actaully alot of other things that where challanging for me to figure outbecuase this time the code logic just felt like becoming more complex and sometimes it's very overwhelming for me as a rookie.
+-Improved boss logic and animation: I gave the boss animations using windows paint, then I improved the logic for the boss to fight with rage when its lives reduces to 50 or below.
 
-Notice: I reduced the levels to 5 levels becuase initially they where 15 and I thought it would be to long to play.
+-aiming indicator- some people who played my game also revealed that it was sometimes confusing where the player is actually aiming so I decided to give it an indicator using Godot's line2d node.
 
+-Powerup: I made the powerup to appear not only once but multiple times , for every time you collecs the coin it waits 7 secs to respawn at a random position again.
 
-Images
-
-<img width="959" height="539" alt="level5" src="https://github.com/user-attachments/assets/add8eb74-ec4a-4f58-8ce7-d62de5ab884c" />
-
-<img width="959" height="539" alt="level5script" src="https://github.com/user-attachments/assets/ae7eadde-865c-4665-9248-ad4177ca9ad0" />
+I guess those are the major upadates for now.
 
 
 
