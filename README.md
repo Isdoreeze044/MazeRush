@@ -21,17 +21,12 @@ Images
 
 Latest Update — December 23, 2026
 
-After alot of playtesting , I found out that MazeRush had a lot of problems, I was focused on fixing these problems to improve thegame play experience and so far I've done the following:
+So far I've giving the boss a health bar and just incase I created a text that shows the boss's lives becuase it takes time to reduce its health, btw I also made the powerup to spawn multiple times so that you could use it to difeat the boss(the power up is like a coin but glows different colors)
 
--Added enemy start door: Enemies normally spawned out randomly out of no specific point on the navigation map and this was frustrationg to players so I decided to create red squares in the game where the players would spawn out from.
+Image
 
--Improved boss logic and animation: I gave the boss animations using windows paint, then I improved the logic for the boss to fight with rage when its lives reduces to 50 or below.
+<img width="959" height="539" alt="boss" src="https://github.com/user-attachments/assets/89158bec-f50d-4332-8d1a-66deef4d7591" />
 
--aiming indicator- some people who played my game also revealed that it was sometimes confusing where the player is actually aiming so I decided to give it an indicator using Godot's line2d node.
-
--Powerup: I made the powerup to appear not only once but multiple times , for every time you collecs the coin it waits 7 secs to respawn at a random position again.
-
-I guess those are the major upadates for now.
 
 
 
