@@ -19,13 +19,16 @@ Images
 <img width="959" height="539" alt="levelscreen2" src="https://github.com/user-attachments/assets/b621f5b6-ad56-4d32-b17d-35d1301280f7" />
 
 
-Latest Update — December 23, 2026
+latest update
 
-So far I've giving the boss a health bar and just incase I created a text that shows the boss's lives becuase it takes time to reduce its health, btw I also made the powerup to spawn multiple times so that you could use it to difeat the boss(the power up is like a coin but glows different colors)
+I made also gave the player a heads up display(health bar) to make the player's live visible and prevent dying quickly. other than that I've also modified some stuffs like the fonts sizes, player's movement process(from func_process to func_physics) and so on
 
-Image
+<img width="959" height="539" alt="healthbar" src="https://github.com/user-attachments/assets/d59053a4-719a-4a29-be10-36a2b787d2b0" />
 
-<img width="959" height="539" alt="boss" src="https://github.com/user-attachments/assets/89158bec-f50d-4332-8d1a-66deef4d7591" />
+
+INSTALLATION UPDATE!
+I've finally made the windows executable file for the game so you could just download and run the game.The executable has the recent updates and renders better than the browser playable, just incase it shows a pck file error just drag the pck file from the "data" folder and drop with the other files and it should run. I will also appreciate if you rate the game on https://vick-88.itch.io/.Thanks
+
 
 
 
