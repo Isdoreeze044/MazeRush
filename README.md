@@ -27,7 +27,7 @@ I made also gave the player a heads up display(health bar) to make the player's 
 
 
 INSTALLATION UPDATE!
-I've finally made the windows executable file for the game so you could just download and run the game.The executable has the recent updates and renders better than the browser playable, just incase it shows a pck file error just drag the pck file from the "data" folder and drop with the other files and it should run. I will also appreciate if you rate the game on https://vick-88.itch.io/.Thanks
+I've finally made the windows executable file for the game so you could just download and run the game.The executable has the recent updates and renders better than the browser playable, just incase it shows a pck file error just drag the pck file from the "data" folder and drop with the other files and it should run. I will also appreciate if you rate the game on https://vick-88.itch.io/ .Thanks
 
 
 
